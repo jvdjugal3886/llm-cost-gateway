@@ -1,0 +1,87 @@
+{
+  "generated_at": "2026-12-27T13:24:48.438847+00:00",
+  "provider_mode": "dry_run",
+  "dataset_size": 50,
+  "similarity_threshold": 0.75,
+  "simulate_latency": true,
+  "modes": [
+    {
+      "mode_name": "Baseline (All-Frontier)",
+      "total_requests": 50,
+      "total_cost_usd": 0.253335,
+      "baseline_cost_usd": 0.253335,
+      "savings_usd": 0.0,
+      "savings_pct": 0.0,
+      "token_matched_savings_pct": 0.0,
+      "avg_latency_ms": 235.68,
+      "p50_latency_ms": 237.41,
+      "p95_latency_ms": 284.32,
+      "exact_cache_hits": 0,
+      "semantic_cache_hits": 0,
+      "cache_hit_rate_pct": 0.0,
+      "cache_precision_pct": 100.0,
+      "prompt_cache_hits": 0,
+      "prompt_cache_hit_rate_pct": 0.0,
+      "cached_prefix_tokens": 0,
+      "tier_counts": {
+        "cheap": 0,
+        "mid": 0,
+        "frontier": 50
+      },
+      "routing_adequacy_pct": 100.0,
+      "wall_time_ms": 13737.08
+    },
+    {
+      "mode_name": "Routing Only",
+      "total_requests": 50,
+      "total_cost_usd": 0.0611143,
+      "baseline_cost_usd": 0.253335,
+      "savings_usd": 0.1922207,
+      "savings_pct": 75.88,
+      "token_matched_savings_pct": 43.48,
+      "avg_latency_ms": 105.09,
+      "p50_latency_ms": 55.46,
+      "p95_latency_ms": 270.33,
+      "exact_cache_hits": 0,
+      "semantic_cache_hits": 0,
+      "cache_hit_rate_pct": 0.0,
+      "cache_precision_pct": 100.0,
+      "prompt_cache_hits": 0,
+      "prompt_cache_hit_rate_pct": 0.0,
+      "cached_prefix_tokens": 0,
+      "tier_counts": {
+        "cheap": 28,
+        "mid": 11,
+        "frontier": 11
+      },
+      "routing_adequacy_pct": 100.0,
+      "wall_time_ms": 6969.85
+    },
+    {
+      "mode_name": "Full Optimized Gateway",
+      "total_requests": 50,
+      "total_cost_usd": 0.0591785,
+      "baseline_cost_usd": 0.253335,
+      "savings_usd": 0.1941565,
+      "savings_pct": 76.64,
+      "token_matched_savings_pct": 45.26,
+      "avg_latency_ms": 86.45,
+      "p50_latency_ms": 51.55,
+      "p95_latency_ms": 231.37,
+      "exact_cache_hits": 9,
+      "semantic_cache_hits": 6,
+      "cache_hit_rate_pct": 30.0,
+      "cache_precision_pct": 100.0,
+      "prompt_cache_hits": 32,
+      "prompt_cache_hit_rate_pct": 64.0,
+      "cached_prefix_tokens": 1898,
+      "tier_counts": {
+        "cheap": 28,
+        "mid": 11,
+        "frontier": 11
+      },
+      "routing_adequacy_pct": 100.0,
+      "wall_time_ms": 7787.59
+    }
+  ]
+}
